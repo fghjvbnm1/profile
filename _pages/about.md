@@ -33,3 +33,17 @@ My research interests include **robot vision, Vision-Language-Action (VLA) model
 This website contains my research projects, publications, CV, and selected notes. For research-related inquiries, please feel free to contact me via email or DM using the links below my profile image.
 
 For a structured overview of my education and experience, see my [CV]({{ '/cv/' | relative_url }}).
+
+---
+
+## Publications
+
+### International
+
+To be updated.
+
+### Domestic
+
+- **시간적 흔적 누적을 이용한 실시간 적외선 소형 표적 탐지**<br>
+  **Jae-hyeong Seo**, Mu-yeol Sung, Jong-woo Lim<br>
+  _IPIU 2027_
