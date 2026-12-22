@@ -57,7 +57,7 @@ To be updated.
 ### Domestic
 
 - **시간적 흔적 누적을 이용한 실시간 적외선 소형 표적 탐지**<br>
-  **Jae-hyeong Seo**, Mu-yeol Sung, Jong-woo Lim<br>
+  **Jae-hyeong Seo**, **Mu-yeol Sung**, Jong-woo Lim<br>
   _IPIU 2027_
 
 </div>
