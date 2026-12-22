@@ -13,7 +13,7 @@ profile:
     <p></p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # social icons are placed in the page content below, above Publications
 
 announcements:
   enabled: false # includes a list of news items
@@ -33,6 +33,11 @@ My research interests include **robot vision, Vision-Language-Action (VLA) model
 This website contains my research projects, publications, CV, and selected notes. For research-related inquiries, please feel free to contact me via email or DM using the links below my profile image.
 
 For a structured overview of my education and experience, see my [CV]({{ '/cv/' | relative_url }}).
+
+<div class="social">
+<div class="contact-icons">{% social_links %}</div>
+<div class="contact-note">{{ site.contact_note }}</div>
+</div>
 
 ---
 
