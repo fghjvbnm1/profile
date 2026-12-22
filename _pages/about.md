@@ -42,13 +42,23 @@ For a structured overview of my education and experience, see my [CV]({{ '/cv/' 
 ---
 
 ## Publications
+{: style="font-size: 2.5rem"}
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem">
+<div markdown="1">
 
 ### International
 
 To be updated.
+
+</div>
+<div markdown="1">
 
 ### Domestic
 
 - **시간적 흔적 누적을 이용한 실시간 적외선 소형 표적 탐지**<br>
   **Jae-hyeong Seo**, Mu-yeol Sung, Jong-woo Lim<br>
   _IPIU 2027_
+
+</div>
+</div>

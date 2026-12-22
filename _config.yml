@@ -7,7 +7,7 @@ first_name: Jay
 middle_name:
 last_name: Seo
 contact_note: >
-  Add the best way to reach you here.
+  <a href="mailto:fghjvbnm1@snu.ac.kr">fghjvbnm1@snu.ac.kr</a>
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Personal profile and portfolio built with al-folio.
 footer_text: >
