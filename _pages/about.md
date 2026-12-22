@@ -34,7 +34,7 @@ This website contains my research projects, publications, CV, and selected notes
 
 For a structured overview of my education and experience, see my [CV]({{ '/cv/' | relative_url }}).
 
-<div class="social">
+<div class="social" style="clear: both">
 <div class="contact-icons">{% social_links %}</div>
 <div class="contact-note">{{ site.contact_note }}</div>
 </div>
